@@ -1,3 +1,4 @@
 [submodule "libs/hbb_common"]
 	path = libs/hbb_common
-	https://github.com/Arsabetfar/hbb_common
+	url= https://github.com/Arsabetfar/isuntech-desk-hbb_common
+
