@@ -490,3 +490,18 @@ div.user-session select {
   color: color(text);
   padding-left: 0.5em;
 }
+
+html, body {
+    direction: rtl !important;
+    text-align: right !important;
+}
+
+label, span, p, div, input, textarea, select, button, .caption, td, th {
+    direction: rtl !important;
+    text-align: right !important;
+}
+
+input.ltr, .id-input, .code-input {
+    direction: ltr !important;
+    text-align: center !important;
+}
